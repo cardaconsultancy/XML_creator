@@ -1,0 +1,22 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated output from your script
+generated_xml/
+report.html
+
+# Virtual environment created by Poetry/venv
+# Poetry usually creates this outside the project, but this is good practice
+.venv/
+venv/
+env/
+
+# VS Code specific files
+# It's often useful to commit .vscode/settings.json to share settings,
+# but you can ignore the whole folder if you prefer.
+.vscode/
+
+# macOS specific files
+.DS_Store
